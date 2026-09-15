@@ -1,0 +1,15 @@
+{
+  "title": "Personal Library Manager",
+  "description": "Streamlit book library manager with JSON-backed storage and per-record identifiers.",
+  "techTags": [
+    "Python",
+    "Streamlit"
+  ],
+  "source": "github",
+  "category": "Python",
+  "live_url": "",
+  "repo_name": "Personal-Library-Manager",
+  "repo_link": true,
+  "image": "",
+  "fetch": false
+}
